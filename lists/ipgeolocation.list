@@ -18,6 +18,7 @@ DOMAIN,geo.sppopups.com
 DOMAIN,geo.wdgtsrc.com
 DOMAIN,geoip.amazing.media
 DOMAIN,geoip.junglefrog.com
+DOMAIN,geoip.noc.gov.ru
 DOMAIN,geoip.pandascore.co
 DOMAIN,geoip.rc.today
 DOMAIN,geoip.vmn.net
@@ -27,6 +28,7 @@ DOMAIN,ip-check-perf.radar.cloudflare.com
 DOMAIN,ip-info.ff.avast.com
 DOMAIN,ip-scan.adspower.net
 DOMAIN,ip.3322.net
+DOMAIN,ip.admin.io.vn
 DOMAIN,ip.anoxinon.de
 DOMAIN,ip.anysrc.net
 DOMAIN,ip.changeip.com
@@ -35,6 +37,7 @@ DOMAIN,ip.comss.net
 DOMAIN,ip.dnsexit.com
 DOMAIN,ip.futurelink.ink
 DOMAIN,ip.gymcalc.cn
+DOMAIN,ip.hetzner.com
 DOMAIN,ip.ipb.to
 DOMAIN,ip.ipyard.com
 DOMAIN,ip.is.cc
@@ -43,10 +46,12 @@ DOMAIN,ip.itqot.ru
 DOMAIN,ip.kutool.com
 DOMAIN,ip.lafibre.info
 DOMAIN,ip.liquidweb.com
+DOMAIN,ip.mail.ru
 DOMAIN,ip.mdosch.de
 DOMAIN,ip.mihana.me
 DOMAIN,ip.nc.gy
 DOMAIN,ip.net.coffee
+DOMAIN,ip.nic.ru
 DOMAIN,ip.niqu.net
 DOMAIN,ip.paco.bg
 DOMAIN,ip.plyz.net
@@ -57,6 +62,7 @@ DOMAIN,ip.siel.si
 DOMAIN,ip.spacecom.cc
 DOMAIN,ip.taobao.com
 DOMAIN,ip.telecom24.link
+DOMAIN,ip.teoh.io
 DOMAIN,ip.urls.is
 DOMAIN,ip.v4.ro.co
 DOMAIN,ip.webmasterhome.cn
@@ -66,18 +72,25 @@ DOMAIN,ip4.8n1.org
 DOMAIN,ip4.anysrc.net
 DOMAIN,ip4.istatmenus.app
 DOMAIN,ip6.8n1.org
+DOMAIN,ip6.admin.io.vn
 DOMAIN,ip6.anysrc.net
 DOMAIN,ip6.istatmenus.app
+DOMAIN,ipgeo.vercel.app
 DOMAIN,ipv4-check-perf.radar.cloudflare.com
+DOMAIN,ipv4-internet.yandex.net
 DOMAIN,ipv4-ip.api.skk.moe
 DOMAIN,ipv4.ddnspod.com
 DOMAIN,ipv4.duiadns.net
+DOMAIN,ipv4.internet.yandex.net
 DOMAIN,ipv4.mudgee.host
 DOMAIN,ipv4.nsupdate.info
 DOMAIN,ipv4.nsx.de
 DOMAIN,ipv4.whatismyip.akamai.com
 DOMAIN,ipv6-check-perf.radar.cloudflare.com
+DOMAIN,ipv6-internet.yandex.net
+DOMAIN,ipv6-ip.hetzner.com
 DOMAIN,ipv6.ddnspod.com
+DOMAIN,ipv6.internet.yandex.net
 DOMAIN,ipv6.mudgee.host
 DOMAIN,ipv6.nsupdate.info
 DOMAIN,ipv6.nsx.de
@@ -99,10 +112,12 @@ DOMAIN,myip.serverplus.tw
 DOMAIN,myip.telespex.com
 DOMAIN,myip.valkos.by
 DOMAIN,twojeip.wp.pl
+DOMAIN,v6ip.mail.ru
 DOMAIN,v6test.ipgg.cn
 DOMAIN,whatismyip.akamai.com
 DOMAIN,whatismyip.unc.edu
 DOMAIN,whatsmyip.mw-rmm.barracudamsp.com
+DOMAIN,whois.pconline.com.cn
 DOMAIN-SUFFIX,02ip.ru
 DOMAIN-SUFFIX,101ip.ru
 DOMAIN-SUFFIX,1ip.fr
@@ -345,7 +360,6 @@ DOMAIN-SUFFIX,geoip.com
 DOMAIN-SUFFIX,geoip.hu
 DOMAIN-SUFFIX,geoip.junglefrog.com
 DOMAIN-SUFFIX,geoip.nekudo.com
-DOMAIN-SUFFIX,geoip.noc.gov.ru
 DOMAIN-SUFFIX,geoip.online
 DOMAIN-SUFFIX,geoip.pandascore.co
 DOMAIN-SUFFIX,geoip.pw
@@ -552,6 +566,7 @@ DOMAIN-SUFFIX,ip-trap.com
 DOMAIN-SUFFIX,ip.3322.net
 DOMAIN-SUFFIX,ip.anoxinon.de
 DOMAIN-SUFFIX,ip.anysrc.net
+DOMAIN-SUFFIX,ip.api.skk.moe
 DOMAIN-SUFFIX,ip.app
 DOMAIN-SUFFIX,ip.cc
 DOMAIN-SUFFIX,ip.changeip.com
@@ -579,7 +594,6 @@ DOMAIN-SUFFIX,ip.istatmenus.app
 DOMAIN-SUFFIX,ip.kutool.com
 DOMAIN-SUFFIX,ip.lafibre.info
 DOMAIN-SUFFIX,ip.liquidweb.com
-DOMAIN-SUFFIX,ip.mail.ru
 DOMAIN-SUFFIX,ip.mdosch.de
 DOMAIN-SUFFIX,ip.me
 DOMAIN-SUFFIX,ip.mihana.me
@@ -588,7 +602,6 @@ DOMAIN-SUFFIX,ip.net
 DOMAIN-SUFFIX,ip.net.coffee
 DOMAIN-SUFFIX,ip.net.pl
 DOMAIN-SUFFIX,ip.network
-DOMAIN-SUFFIX,ip.nic.ru
 DOMAIN-SUFFIX,ip.niqu.net
 DOMAIN-SUFFIX,ip.paco.bg
 DOMAIN-SUFFIX,ip.pe.kr
@@ -607,7 +620,6 @@ DOMAIN-SUFFIX,ip.spacecom.cc
 DOMAIN-SUFFIX,ip.sy
 DOMAIN-SUFFIX,ip.taobao.com
 DOMAIN-SUFFIX,ip.telecom24.link
-DOMAIN-SUFFIX,ip.teoh.io
 DOMAIN-SUFFIX,ip.tl
 DOMAIN-SUFFIX,ip.tyk.nu
 DOMAIN-SUFFIX,ip.urls.is
@@ -1389,6 +1401,7 @@ DOMAIN-SUFFIX,myip.vc
 DOMAIN-SUFFIX,myip.world
 DOMAIN-SUFFIX,myip.ws
 DOMAIN-SUFFIX,myip.wtf
+DOMAIN-SUFFIX,myip.xyz
 DOMAIN-SUFFIX,myip.yt
 DOMAIN-SUFFIX,myip.zone
 DOMAIN-SUFFIX,myip4.de
@@ -1452,6 +1465,7 @@ DOMAIN-SUFFIX,mypublicip.com
 DOMAIN-SUFFIX,mypublicip.io
 DOMAIN-SUFFIX,mypublicip.live
 DOMAIN-SUFFIX,mypublicip.net
+DOMAIN-SUFFIX,nekudo.com
 DOMAIN-SUFFIX,nemip.dk
 DOMAIN-SUFFIX,networkdatalabs.com
 DOMAIN-SUFFIX,nexip.online
