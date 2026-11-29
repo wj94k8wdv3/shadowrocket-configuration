@@ -359,7 +359,6 @@ DOMAIN-SUFFIX,geoip.co.uk
 DOMAIN-SUFFIX,geoip.com
 DOMAIN-SUFFIX,geoip.hu
 DOMAIN-SUFFIX,geoip.junglefrog.com
-DOMAIN-SUFFIX,geoip.nekudo.com
 DOMAIN-SUFFIX,geoip.online
 DOMAIN-SUFFIX,geoip.pandascore.co
 DOMAIN-SUFFIX,geoip.pw
@@ -564,6 +563,7 @@ DOMAIN-SUFFIX,ip-tracker.net
 DOMAIN-SUFFIX,ip-tracker.org
 DOMAIN-SUFFIX,ip-trap.com
 DOMAIN-SUFFIX,ip.3322.net
+DOMAIN-SUFFIX,ip.admin.io.vn
 DOMAIN-SUFFIX,ip.anoxinon.de
 DOMAIN-SUFFIX,ip.anysrc.net
 DOMAIN-SUFFIX,ip.api.skk.moe
@@ -620,6 +620,7 @@ DOMAIN-SUFFIX,ip.spacecom.cc
 DOMAIN-SUFFIX,ip.sy
 DOMAIN-SUFFIX,ip.taobao.com
 DOMAIN-SUFFIX,ip.telecom24.link
+DOMAIN-SUFFIX,ip.teoh.io
 DOMAIN-SUFFIX,ip.tl
 DOMAIN-SUFFIX,ip.tyk.nu
 DOMAIN-SUFFIX,ip.urls.is
@@ -684,6 +685,7 @@ DOMAIN-SUFFIX,ip4.tw
 DOMAIN-SUFFIX,ip4.uz
 DOMAIN-SUFFIX,ip4only.me
 DOMAIN-SUFFIX,ip6.8n1.org
+DOMAIN-SUFFIX,ip6.admin.io.vn
 DOMAIN-SUFFIX,ip6.anysrc.net
 DOMAIN-SUFFIX,ip6.biz
 DOMAIN-SUFFIX,ip6.ch
@@ -1104,6 +1106,7 @@ DOMAIN-SUFFIX,ipv4.se
 DOMAIN-SUFFIX,ipv4.whatismyip.akamai.com
 DOMAIN-SUFFIX,ipv6-check-perf.radar.cloudflare.com
 DOMAIN-SUFFIX,ipv6-internet.yandex.net
+DOMAIN-SUFFIX,ipv6-ip.hetzner.com
 DOMAIN-SUFFIX,ipv6.ddnspod.com
 DOMAIN-SUFFIX,ipv6.gg
 DOMAIN-SUFFIX,ipv6.internet.yandex.net
