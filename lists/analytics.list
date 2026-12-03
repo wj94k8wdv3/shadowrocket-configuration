@@ -46,6 +46,7 @@ DOMAIN-SUFFIX,app-analytics-services.com
 DOMAIN-SUFFIX,app-measurement.com
 DOMAIN-SUFFIX,app-worker.visitor-analytics.io
 DOMAIN-SUFFIX,app.pendo.io
+DOMAIN-SUFFIX,appboycdn.com
 DOMAIN-SUFFIX,applog.uc.cn
 DOMAIN-SUFFIX,appmetrica.yandex.com
 DOMAIN-SUFFIX,appmetrica.yandex.net
@@ -68,6 +69,7 @@ DOMAIN-SUFFIX,browser-intake-datadoghq.com
 DOMAIN-SUFFIX,browser-intake-datadoghq.eu
 DOMAIN-SUFFIX,browser-intake-us3-datadoghq.com
 DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
+DOMAIN-SUFFIX,btttag.com
 DOMAIN-SUFFIX,bugly.qq.com
 DOMAIN-SUFFIX,busuanzi.ibruce.info
 DOMAIN-SUFFIX,careers-analytics.recruitee.com
@@ -134,6 +136,7 @@ DOMAIN-SUFFIX,events.anthropic.com
 DOMAIN-SUFFIX,events.claude.ai
 DOMAIN-SUFFIX,events.framer.com
 DOMAIN-SUFFIX,events.fullstory.com
+DOMAIN-SUFFIX,events.launchdarkly.com
 DOMAIN-SUFFIX,events.mapbox.com
 DOMAIN-SUFFIX,faro-collector-prod-us-central-0.grafana.net
 DOMAIN-SUFFIX,firebase-settings.crashlytics.com
