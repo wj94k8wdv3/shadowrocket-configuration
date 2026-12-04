@@ -13,8 +13,10 @@ DOMAIN-SUFFIX,alivc-aio.cn-hangzhou.dualstack.log.aliyuncs.com
 DOMAIN-SUFFIX,alog.umeng.com
 DOMAIN-SUFFIX,amazonservices.122.2o7.net
 DOMAIN-SUFFIX,an.getro.com
+DOMAIN-SUFFIX,analytics-api-s.cloudinary.com
 DOMAIN-SUFFIX,analytics.ahrefs.com
 DOMAIN-SUFFIX,analytics.coinbase.com
+DOMAIN-SUFFIX,analytics.de.algolia.com
 DOMAIN-SUFFIX,analytics.edge.apple.com
 DOMAIN-SUFFIX,analytics.escapethecave.ai
 DOMAIN-SUFFIX,analytics.flurry.com
@@ -337,6 +339,7 @@ DOMAIN-SUFFIX,us-assets.i.posthog.com
 DOMAIN-SUFFIX,us.i.posthog.com
 DOMAIN-SUFFIX,uxi-ingestion.us.mlde.workday.com
 DOMAIN-SUFFIX,vars.hotjar.com
+DOMAIN-SUFFIX,video-analytics-api.cloudinary.com
 DOMAIN-SUFFIX,video-stats.video.google.com
 DOMAIN-SUFFIX,visualwebsiteoptimizer.com
 DOMAIN-SUFFIX,vpdcp.com
