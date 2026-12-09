@@ -107,6 +107,7 @@ DOMAIN,taxi.yandex.ru
 DOMAIN,transport.mos.ru
 DOMAIN-SUFFIX,1.psbank.ru
 DOMAIN-SUFFIX,13.alfabank.ru
+DOMAIN-SUFFIX,13.alfabank.tv
 DOMAIN-SUFFIX,131.ru
 DOMAIN-SUFFIX,1c-bitrix.ru
 DOMAIN-SUFFIX,1c.raif.ru
@@ -810,6 +811,7 @@ DOMAIN-SUFFIX,engels-city.ru
 DOMAIN-SUFFIX,enter.unicredit.ru
 DOMAIN-SUFFIX,enterly.ru
 DOMAIN-SUFFIX,envelope.lockobank.ru
+DOMAIN-SUFFIX,equb.finance
 DOMAIN-SUFFIX,er-fin.com
 DOMAIN-SUFFIX,era-invest.ru
 DOMAIN-SUFFIX,ermakbank.ru
@@ -1212,6 +1214,7 @@ DOMAIN-SUFFIX,kod.ru
 DOMAIN-SUFFIX,kollag.gift-cards.ru
 DOMAIN-SUFFIX,komfortkredit.ru
 DOMAIN-SUFFIX,kontur.ru
+DOMAIN-SUFFIX,konturbank.ru
 DOMAIN-SUFFIX,kopeysk-okrug.ru
 DOMAIN-SUFFIX,korona-perevod.com
 DOMAIN-SUFFIX,korona.com
@@ -1679,7 +1682,7 @@ DOMAIN-SUFFIX,onlinecredit.ru
 DOMAIN-SUFFIX,ooc-school.ru
 DOMAIN-SUFFIX,open-broker.ru
 DOMAIN-SUFFIX,open.capitalkredit.ru
-DOMAIN-SUFFIX,open.kontur.ru
+DOMAIN-SUFFIX,open.konturbank.ru
 DOMAIN-SUFFIX,open.ru
 DOMAIN-SUFFIX,open.tochka.com
 DOMAIN-SUFFIX,openapi.raif.ru
@@ -1834,6 +1837,7 @@ DOMAIN-SUFFIX,profitbank.ru
 DOMAIN-SUFFIX,promatkap.ru
 DOMAIN-SUFFIX,promo.crediteurope.ru
 DOMAIN-SUFFIX,promo.kk.bank
+DOMAIN-SUFFIX,promo.konturbank.ru
 DOMAIN-SUFFIX,promo.mygift.ru
 DOMAIN-SUFFIX,promo.norvikbank.ru
 DOMAIN-SUFFIX,promo.sber.ru
@@ -2575,7 +2579,6 @@ DOMAIN-SUFFIX,xn--80ab0acoo.xn--p1ai
 DOMAIN-SUFFIX,xn--80ab2aant.xn--p1ai
 DOMAIN-SUFFIX,xn--80abclbyjxftaheo.xn--p1ai
 DOMAIN-SUFFIX,xn--80abcykcpfdu.xn--p1ai
-DOMAIN-SUFFIX,xn--80abi0aocbndh.xn--p1ai
 DOMAIN-SUFFIX,xn--80abidppcrd6g.xn--p1ai
 DOMAIN-SUFFIX,xn--80abkdocegchudk7aiqk6fud.xn--p1ai
 DOMAIN-SUFFIX,xn--80abkdqhcx2axc.xn--p1ai
@@ -2590,7 +2593,6 @@ DOMAIN-SUFFIX,xn--80atbkdbppdcuz.xn--p1ai
 DOMAIN-SUFFIX,xn--90a4aaz.xn--p1ai
 DOMAIN-SUFFIX,xn--90ab2c.xn--p1ai
 DOMAIN-SUFFIX,xn--90abfdabg8bl7afa.xn--p1ai
-DOMAIN-SUFFIX,xn--90af9a.xn--p1ai
 DOMAIN-SUFFIX,xn--90agclcdedgvi3agok6e7c.xn--p1ai
 DOMAIN-SUFFIX,xn--90arf.xn--p1ai
 DOMAIN-SUFFIX,xn--b1acdqftdebb.xn--80abcykcpfdu.xn--p1ai
